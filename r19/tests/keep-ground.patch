@@ -1,0 +1,12 @@
+--- a/brain/shortcut.py
++++ b/brain/shortcut.py
+@@ -150,7 +150,8 @@
+             value = self.fork_value(other, option, runner.tracker, gain) if fork else gain
+             score = value + 0.15 * self.saving
+             cut = fork and self.rim_cut(other, runner.tracker, option)
+-            chosen = math.isfinite(score) and (score > 0.55 or cut)
++            # Fixed opening choice for the paired diagnostic.
++            chosen = False
+             runner.tactics.append(
+                 {
+                     "step": step,

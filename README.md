@@ -1,10 +1,31 @@
-# R18 · When does a shortcut pay?
+# R19.11 · What if the chaser can follow you over the obstacle?
+
+[**Run five games on CPU**](r19/README.md) · [**Watch the replay**](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r19-quad.mp4) · [Planner](r19/brain/contest.py) · [Controller](r19/parkour_3d/runner.py) · [Weights](r18/models.json) · [Paired games](r19/results/games.csv)
+
+In the first two chases, orange ducks under a bench, checks where blue is heading and crosses a diagonal brace to cut off the return. The second tag comes with 0.19 s left. The film then compares two escapes from the same start. When orange follows blue through the first opening, blue slips back through the second.
+
+| Local Quad v4 result | R18 | R19.11 |
+|---|---:|---:|
+| All 448 role and opponent conditions | 368 (82.1%) | 396 (88.4%) |
+| Against fixed rules on S2 and Sprint | 122/128 | 124/128 |
+| Against a multi-skill R18 | 32/64 | 47/64 |
+| As chaser against a multi-skill R18 | 3/32 | 16/32 |
+
+The rows below the total are subsets. This comparison uses the same motion policies on both versions. The planner can now anticipate a rival taking the same shortcut. With one R19.11 chaser fixed, estimating its crossing ability raised escapes from 14 to 23 in 32 games. The inside cut in the film is an optional experiment. It hurt against an early interceptor, so it is off by default.
+
+[PR #34](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/pull/34) enters the blind Agile WCT V11 cerebellum alone. This branch is a separate local study of a joint controller on one calibrated arena. It is outside both rankings. R19.11 shares the weights in `r18/`. Keep both folders together. See [the protocol and limitations](r19/README.md#reading-the-results) and [licences](NOTICE).
+
+To check the tables with the Python standard library, run `python r19/report.py`. To verify the whole download on Linux, run `sha256sum --quiet -c SHA256SUMS` here.
+
+---
+
+## Previous release · R18
 
 [**Run R18 on CPU**](r18/README.md) · [Model card](r18/MODEL_CARD.md) · [Weights and checksums](r18/models.json)
 
 [Two chases from the same start · 53 s](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r18-compare.mp4) · [Seven obstacles in one run · 41 s](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/relay-seven.mp4) · [Paired results](matched-games.csv) · [Passage checks](passages.csv)
 
-This is the first public look at an experimental brain and controller built around Agile V11. [RobotWCT draft #34](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/pull/34) submits the blind V11 controller alone. R18 uses extra policies and access to the map. Its results are outside both leaderboards. This branch includes the inference code and weights for both layers, the tests and the films.
+This was the first public look at an experimental brain and controller built around Agile V11. [RobotWCT draft #34](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/pull/34) submits the blind V11 controller alone. R18 uses extra policies and access to the map. Its results are outside both leaderboards. This branch includes the inference code and weights for both layers, the tests and the films.
 
 [![The orange chaser supports itself on the table, lands and ducks under the ramp.](vault-and-duck.gif)](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r18-compare.mp4)
 

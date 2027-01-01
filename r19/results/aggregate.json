@@ -1,0 +1,138 @@
+{
+  "starts": [
+    94120,
+    94121,
+    94122,
+    94123,
+    94124,
+    94125,
+    94126,
+    94127,
+    94128,
+    94129,
+    94130,
+    94131,
+    94132,
+    94133,
+    94134,
+    94135,
+    94136,
+    94137,
+    94138,
+    94139,
+    94140,
+    94141,
+    94142,
+    94143,
+    94144,
+    94145,
+    94146,
+    94147,
+    94148,
+    94149,
+    94150,
+    94151
+  ],
+  "before": {
+    "games": 448,
+    "wins": 368,
+    "normal_wins": 363,
+    "normal_games": 441,
+    "falls": 2,
+    "exits": 0,
+    "slow_max_s": 0.84,
+    "near_max_s": 5.0,
+    "max_command_p99_ms": 2.905,
+    "skills": {
+      "duck": {
+        "attempts": 343,
+        "crossed": 310,
+        "head_contacts": 0,
+        "stable": 251,
+        "stable_crossing": 251,
+        "end_before_check": 37,
+        "no_arrival": 55,
+        "unfinished_evaded": 36,
+        "unfinished_chaser fell": 3,
+        "unfinished_tag": 16
+      },
+      "brace": {
+        "attempts": 164,
+        "crossed": 164,
+        "head_contacts": 0,
+        "stable": 153,
+        "stable_crossing": 153,
+        "no_arrival": 3,
+        "unfinished_tag": 2,
+        "end_before_check": 8,
+        "unfinished_evaded": 1
+      },
+      "palm": {
+        "attempts": 26,
+        "crossed": 26,
+        "head_contacts": 0,
+        "stable": 26,
+        "stable_crossing": 26
+      }
+    }
+  },
+  "after": {
+    "games": 448,
+    "wins": 396,
+    "normal_wins": 392,
+    "normal_games": 444,
+    "falls": 0,
+    "exits": 0,
+    "slow_max_s": 0.84,
+    "near_max_s": 5.0,
+    "max_command_p99_ms": 2.885,
+    "skills": {
+      "duck": {
+        "attempts": 339,
+        "crossed": 301,
+        "head_contacts": 0,
+        "stable": 233,
+        "stable_crossing": 233,
+        "end_before_check": 42,
+        "no_arrival": 64,
+        "unfinished_evaded": 48,
+        "unfinished_chaser fell": 2,
+        "unfinished_tag": 14
+      },
+      "brace": {
+        "attempts": 170,
+        "crossed": 170,
+        "head_contacts": 0,
+        "stable": 156,
+        "stable_crossing": 156,
+        "end_before_check": 10,
+        "no_arrival": 4,
+        "unfinished_tag": 4
+      },
+      "palm": {
+        "attempts": 57,
+        "crossed": 57,
+        "head_contacts": 0,
+        "stable": 55,
+        "stable_crossing": 55,
+        "no_arrival": 2,
+        "unfinished_tag": 2
+      }
+    }
+  },
+  "changes": {
+    "same": 396,
+    "gain": 40,
+    "loss": 12
+  },
+  "win_points": 6.25,
+  "win_points_interval": [
+    3.348,
+    9.152
+  ],
+  "signed_seconds": 0.8745,
+  "seconds_interval": [
+    0.4071,
+    1.3539
+  ]
+}

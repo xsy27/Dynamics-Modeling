@@ -1,0 +1,30 @@
+--- a/brain/shortcut.py
++++ b/brain/shortcut.py
+@@ -130,17 +130,6 @@
+         if step == 0:
+             self.choose(runner, pose, speed, other)
+         if self.run_up is not None:
+-            # Cancel an optional cut when the runner has not moved towards the exit.
+-            if step == 25 and self.saving <= -0.45:
+-                origin = runner.tracker.history[0][1]
+-                lane = self.run_up.lane
+-                advance = float((other - origin) @ lane.direction)
+-                if math.dist(origin, other) < 0.10 and advance <= 0.0 and math.dist(lane.end, other) > 3.4:
+-                    self.run_up = None
+-                    runner.tactics.append(
+-                        {"step": step, "route": "palm-north", "chosen": False, "reason": "uncommitted"}
+-                    )
+-                    return None
+             if step < 46:
+                 return launch(pose)
+             gain = self.value.gain(runner.tracker.history)
+@@ -150,7 +139,8 @@
+             value = self.fork_value(other, option, runner.tracker, gain) if fork else gain
+             score = value + 0.15 * self.saving
+             cut = fork and self.rim_cut(other, runner.tracker, option)
+-            chosen = math.isfinite(score) and (score > 0.55 or cut)
++            # Fixed opening choice for the paired diagnostic.
++            chosen = math.isfinite(score)
+             runner.tactics.append(
+                 {
+                     "step": step,
