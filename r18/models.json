@@ -1,0 +1,212 @@
+{
+  "models": [
+    {
+      "path": "course/summit/policy.onnx",
+      "sha256": "0f326af2070115c264434ab4ee8549dc7226fb18fffc1b860a40aae7407cfd51",
+      "bytes": 1489357,
+      "initializer_values": 372021,
+      "checkpoint_sha256": "4a810479082f9146a961b3d37efa9dc2fa845130ac43c64c348afdb5cf91b525",
+      "checkpoint": "chain/model_4550",
+      "training": {
+        "envs": 1536,
+        "epochs": 670,
+        "seed": 121803,
+        "h0": 0.938,
+        "h1": 1.089,
+        "hands": 32.0,
+        "rate": 0.000234
+      },
+      "initialized_from": "high3b/model_4300",
+      "meta_sha256": "02fb97094391587de94ab5bdc2f10e4210024628f999e95cf4c8b2073a46fb03"
+    },
+    {
+      "path": "policies/agile_wct_v11/policy.onnx",
+      "sha256": "b881aeb6fdc9314f65a406b522d50bcaced2569913cbfe6990e1590114ac0c16",
+      "bytes": 1884247,
+      "initializer_values": 470709,
+      "matching_checkpoint": "agile_cmd_v11_turbo/model_279",
+      "checkpoint_sha256": "d6b04edac3ca8acd1747f31fa65194dde8fa3f0433d592bb095b8535299fe089",
+      "meta_sha256": "96e3679fcadca04bc3e3b9bb0d6c1fc4bf86019c4d2d96d20fea952f0c038a68"
+    },
+    {
+      "path": "policies/brace/policy.onnx",
+      "sha256": "25f7e1fec6cfe4dd9dea22e22b42d7335dc1006df11d2d33577d56139e32ce84",
+      "bytes": 1522253,
+      "initializer_values": 380245,
+      "checkpoint_sha256": "4ebeb58b4f649162e4c11183d8ac14bb615917189a108cb18db44d2e8f3e3514",
+      "checkpoint": "brace1/model_1000",
+      "training": {
+        "envs": 1536,
+        "epochs": 2200,
+        "seed": 2853
+      },
+      "meta_sha256": "b76e8e9784a43ce7cbc7cfbcd15a8674e549d493503f398fe5205324d5058fa6"
+    },
+    {
+      "path": "policies/flight/policy.onnx",
+      "sha256": "f988b063ec7432d9ff646f2aa125e12e4f7419877a844c9c57bab92a6380b4c1",
+      "bytes": 1489357,
+      "initializer_values": 372021,
+      "checkpoint_sha256": "9555e92fed2c2b5b61e96b589144c2bb21df4292a8ea80a67ec01d6c1b3d3a7b",
+      "checkpoint": "flight2/model_2100",
+      "training": {
+        "envs": 1536,
+        "epochs": 1900,
+        "seed": 8311,
+        "h0": 0.56,
+        "h1": 0.642,
+        "hands": 15,
+        "rate": 0.00067
+      },
+      "initialized_from": "flight-base",
+      "meta_sha256": "d873691535b0c09514ef3193ea3bc7d052ef8e075adfb726f0acd066a0305d83"
+    },
+    {
+      "path": "policies/high/policy.onnx",
+      "sha256": "725880225b1d81bf3423d28630b8f1a8bfce93e1c0eb1636d333b0e0690f56db",
+      "bytes": 1489357,
+      "initializer_values": 372021,
+      "checkpoint_sha256": "5f30a0dcfe208f112ab69748c92fe4e03787948a5c5fdbbc1395dde89f3b56a8",
+      "checkpoint": "high2/model_3459",
+      "training": {
+        "envs": 1536,
+        "epochs": 1010,
+        "seed": 9965,
+        "h0": 0.789,
+        "h1": 0.968,
+        "hands": 29.0,
+        "rate": 0.00067
+      },
+      "initialized_from": "high1/model_2450",
+      "meta_sha256": "02fb97094391587de94ab5bdc2f10e4210024628f999e95cf4c8b2073a46fb03"
+    },
+    {
+      "path": "policies/landing/policy.onnx",
+      "sha256": "c85ffafff79cb020a5a3814f01f24efc80e656752b8dca28de19ddc567b08f2d",
+      "bytes": 1522253,
+      "initializer_values": 380245,
+      "checkpoint_sha256": "3f9d34e15e1a5b9fdde7628799dc83c84c4767844fc38ecbe066987e033d42fe",
+      "checkpoint": "catch1/model_1800",
+      "training": {
+        "envs": 1536,
+        "epochs": 1600,
+        "seed": 1741
+      },
+      "initialized_from": "brake1/model_1600",
+      "meta_sha256": "cbacec9c6e19ed65c813fca2a85be6815d299b5b3a862691e953e9465a662172"
+    },
+    {
+      "path": "policies/palm/policy.onnx",
+      "sha256": "801fd82257be68672ddcee0689a8e4e77d88d4e3480f69c56f0d52452eebf03d",
+      "bytes": 1489357,
+      "initializer_values": 372021,
+      "checkpoint_sha256": "7e86b14f352888d80aa55a230c6a799720408d8a59db26ed63d0b4b57552cf79",
+      "checkpoint": "palm1/model_2100",
+      "training": {
+        "envs": 1536,
+        "epochs": 1350,
+        "seed": 2197,
+        "h0": 0.57,
+        "h1": 0.644,
+        "hands": 34.0,
+        "rate": 0.00067
+      },
+      "initialized_from": "stride2/model_1750",
+      "meta_sha256": "02fb97094391587de94ab5bdc2f10e4210024628f999e95cf4c8b2073a46fb03"
+    },
+    {
+      "path": "policies/parkour_v104_front_roll_a/policy.onnx",
+      "sha256": "89129c56be8847095b61febcb53c1cebc21c860150637214cd8c71d13c7bb2c2",
+      "bytes": 1489477,
+      "initializer_values": 372021,
+      "matching_checkpoint": "parkour_v104_front_roll_a/model_1399",
+      "checkpoint_sha256": "eb1f168faf0c816eaeea821d42597a6462c080abb6318352f0292ac346c9ff8b",
+      "meta_sha256": "d873691535b0c09514ef3193ea3bc7d052ef8e075adfb726f0acd066a0305d83"
+    },
+    {
+      "path": "policies/parkour_v108_squat_run/policy.onnx",
+      "sha256": "4bd89fcb17de4d523a114cc4b1f9596c0d61727799ec6c3cabe92f2d4419d378",
+      "bytes": 1884229,
+      "initializer_values": 470709,
+      "matching_checkpoint": "parkour_v108_squat_run/model_449",
+      "checkpoint_sha256": "14deaa1352f167f4591a3b041a2a3df72fdee5dc7b791212e3dccedd3a7f20bf",
+      "meta_sha256": "0ce1b02bcb8f50dcd5d677d4de2e0b73290aec21e767e6f06ca29e9bb944bc78"
+    },
+    {
+      "path": "policies/parkour_v12_pad_cross/policy.onnx",
+      "sha256": "4cc01b59ce4c42fe959857350cc287b49eb82c639c3737eb9d8da19510ebcd8e",
+      "bytes": 1986913,
+      "initializer_values": 496409,
+      "matching_checkpoint": "pad_live_v11_a/model_50",
+      "checkpoint_sha256": "a1eb3911f75825542bcd4b37ed44ff8a301a3aeb1f88d567279bcbccaaed4e65",
+      "meta_sha256": "d7a8963225a159d10a705886c652cc56230e73ed8d81d6058a274621dd95a775"
+    },
+    {
+      "path": "policies/rise/policy.onnx",
+      "sha256": "22499908aa67803fa9e6f322c09d3da054c20715a40893d2e362a99545003b68",
+      "bytes": 1522253,
+      "initializer_values": 380245,
+      "checkpoint_sha256": "de9827cc55f1f9431fba5df7918a47ef4247d7e830cc761ecbe1075a6a763fb2",
+      "checkpoint": "finish2/model_1900",
+      "training": {
+        "envs": 1536,
+        "epochs": 1260,
+        "seed": 7432
+      },
+      "initialized_from": "brake1/model_1500",
+      "meta_sha256": "cbacec9c6e19ed65c813fca2a85be6815d299b5b3a862691e953e9465a662172"
+    },
+    {
+      "path": "policies/sled/policy.onnx",
+      "sha256": "00fcb682fc3e8ccf838a8a322a2646a114e3c7298743572259f2cb9b5f644e42",
+      "bytes": 1522253,
+      "initializer_values": 380245,
+      "checkpoint_sha256": "c951a7d2accd7efb1bb82d0f6418eb932aa7b9c794bc6fc7c2c42b5568f409dc",
+      "checkpoint": "straight1/model_1200",
+      "training": {
+        "envs": 1536,
+        "epochs": 940,
+        "seed": 9264
+      },
+      "initialized_from": "sled4/model_1100",
+      "meta_sha256": "4481e791123ae7f152dd97b4960e0699ce04c7ce9398a4a4c1de561850706818"
+    },
+    {
+      "path": "policies/summit/policy.onnx",
+      "sha256": "297e2adf1828b21efecf126482d7027f48e6ebbadf61f891afe738b7af4c06f9",
+      "bytes": 1489357,
+      "initializer_values": 372021,
+      "checkpoint_sha256": "4df7f38da57a334074a98fb5d11603ebc9e5879ff5d3a02697f2cc12e4623c34",
+      "checkpoint": "high3b/model_4300",
+      "training": {
+        "envs": 1536,
+        "epochs": 610,
+        "seed": 10086,
+        "h0": 0.912,
+        "h1": 1.06,
+        "hands": 29.0,
+        "rate": 0.00029
+      },
+      "initialized_from": "high3/model_3850",
+      "meta_sha256": "02fb97094391587de94ab5bdc2f10e4210024628f999e95cf4c8b2073a46fb03"
+    }
+  ],
+  "brain": [
+    {
+      "path": "brain/forecast.npz",
+      "sha256": "2fe83f626e56f85e7b3630be317a8debc7b94c4d83c794865409ddb525b6efd7",
+      "bytes": 68116,
+      "parameters": 16429
+    },
+    {
+      "path": "brain/opening.npz",
+      "sha256": "50acda1a9a0044228fefdd25417769f0ba201bdd176585980844d90785fef667",
+      "bytes": 3976,
+      "parameters": 480
+    }
+  ],
+  "runtime_sha256": "8e54b33a3e75401c244ee50ab5738f896309a2c728e27bd3a8ae83395c922939",
+  "qualification_sha256": "f00aa895f4f971b7a373fd53d7c05cb0e4f3311dfafb439bc02da491d1918913",
+  "version": "R18",
+  "benchmark": "a6716eadb0aa80b89c7116f3c84d0671260cc6bb"
+}

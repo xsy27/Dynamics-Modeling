@@ -1,0 +1,25 @@
+Agile WCT · R18 preview
+Copyright 2027 xsy27
+
+Code and contributor-trained model weights are distributed under the Apache
+License, Version 2.0. The simulation records, tables, images and videos are
+published under Creative Commons Attribution 4.0 International. Credit xsy27
+and RobotWCT when reusing these materials.
+
+RobotWCT, Copyright 2026 RobotWCT Contributors
+https://github.com/Frank-ZY-Dou/Dynamics-Modeling/tree/a6716eadb0aa80b89c7116f3c84d0671260cc6bb/Benchmark_WCT
+The local match and course programs adapt the RobotWCT simulation interface
+to an experimental joint controller. They add pairing, motion observations,
+trajectory checks and a separate training course. The upstream arena, referee,
+opponent programs and opponent weights are external dependencies.
+The upstream notices are available in Benchmark_WCT/NOTICE.
+
+Super Visual Mimic, Copyright 2026 The SuperVisualMimic Authors
+https://github.com/SuperVisualMimic/SuperVisualMimic
+The compiled robot and SVM files are obtained separately by the upstream
+installer and retain their own terms.
+
+Unitree Robotics
+The G1 simulation and visualizations use the Unitree G1 model. Its BSD
+3-Clause notice is reproduced in LICENSES/BSD-3-Clause-Unitree.txt. The
+robot meshes are not distributed here.

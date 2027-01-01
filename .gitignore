@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+upstream/
+runs/
+MUJOCO_LOG.TXT

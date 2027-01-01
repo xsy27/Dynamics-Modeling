@@ -1,12 +1,23 @@
 # R18 · When does a shortcut pay?
 
+[**Run R18 on CPU**](r18/README.md) · [Model card](r18/MODEL_CARD.md) · [Weights and checksums](r18/models.json)
+
 [Two chases from the same start · 53 s](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r18-compare.mp4) · [Seven obstacles in one run · 41 s](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/relay-seven.mp4) · [Paired results](matched-games.csv) · [Passage checks](passages.csv)
 
-This is the first public look at an experimental brain and controller built around Agile V11. [RobotWCT draft #34](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/pull/34) submits the blind V11 controller alone. R18 uses extra policies and access to the map. Its results are outside both leaderboards. This branch contains footage and measurements only.
+This is the first public look at an experimental brain and controller built around Agile V11. [RobotWCT draft #34](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/pull/34) submits the blind V11 controller alone. R18 uses extra policies and access to the map. Its results are outside both leaderboards. This branch includes the inference code and weights for both layers, the tests and the films.
 
 [![The orange chaser supports itself on the table, lands and ducks under the ramp.](vault-and-duck.gif)](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r18-compare.mp4)
 
 At development start **80512**, the orange chaser takes a table and a ramp in one movement. It tags the evader at **14.045 s**. Going around takes **20.510 s**. In the second half the robots swap roles. Blue ducks under a bench, clears a diagonal brace and passes under the same table in both directions. It stays free for **30 s**. The floor route ends in a tag at **16.460 s**. The film shows a selected example against Map MPC with Platforms. The left side shows floor routes only.
+
+## Reproduce the preview
+
+After [setup](r18/README.md#set-up), run these commands from `r18/`. The first reproduces the two films' trajectories. The second plays both route settings in all 96 pairs.
+
+```bash
+python run.py demo runs/demo
+python run.py compare runs/pairs
+```
 
 ## Paired test
 
@@ -35,4 +46,4 @@ Start 95287 was the fastest of 384 trials (95000–95383), at 41.46 s. All 384 f
 
 ---
 
-Simulation footage and results by [xsy27](https://github.com/xsy27), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Made with [RobotWCT](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/tree/a6716eadb0aa80b89c7116f3c84d0671260cc6bb/Benchmark_WCT) and the [Unitree G1](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/a6716eadb0aa80b89c7116f3c84d0671260cc6bb/Benchmark_WCT/LICENSES/BSD-3-Clause-Unitree.txt). File hashes are in [SHA256SUMS](SHA256SUMS).
+Simulation footage and results by [xsy27](https://github.com/xsy27), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Made with [RobotWCT](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/tree/a6716eadb0aa80b89c7116f3c84d0671260cc6bb/Benchmark_WCT) and the [Unitree G1](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/a6716eadb0aa80b89c7116f3c84d0671260cc6bb/Benchmark_WCT/LICENSES/BSD-3-Clause-Unitree.txt). Code and weights are under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) and [SHA256SUMS](SHA256SUMS).

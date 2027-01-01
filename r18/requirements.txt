@@ -1,0 +1,5 @@
+# Tested with Python 3.11.15 on Linux x86-64.
+numpy==2.4.2
+mujoco==3.16.0
+onnxruntime==1.32.0
+Pillow==13.0.0
