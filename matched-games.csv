@@ -1,0 +1,97 @@
+start,opponent,role,floor_outcome,floor_s,skills_outcome,skills_s
+80500,Rules + S2,chaser,tag,14.720,tag,13.510
+80500,Rules + S2,evader,tag,19.060,evaded,30.000
+80500,Map MPC + S2,chaser,tag,20.115,tag,17.915
+80500,Map MPC + S2,evader,tag,19.475,evaded,30.000
+80500,Map MPC + Platforms,chaser,tag,20.235,tag,14.410
+80500,Map MPC + Platforms,evader,tag,18.940,evaded,30.000
+80501,Rules + S2,chaser,tag,5.385,tag,5.385
+80501,Rules + S2,evader,evaded,30.000,evaded,30.000
+80501,Map MPC + S2,chaser,tag,19.015,tag,19.015
+80501,Map MPC + S2,evader,tag,19.360,evaded,30.000
+80501,Map MPC + Platforms,chaser,tag,20.490,tag,20.490
+80501,Map MPC + Platforms,evader,tag,19.680,evaded,30.000
+80502,Rules + S2,chaser,tag,6.790,tag,6.790
+80502,Rules + S2,evader,tag,24.170,evaded,30.000
+80502,Map MPC + S2,chaser,tag,7.465,tag,7.465
+80502,Map MPC + S2,evader,tag,18.405,evaded,30.000
+80502,Map MPC + Platforms,chaser,tag,7.575,tag,7.575
+80502,Map MPC + Platforms,evader,tag,17.310,tag,16.605
+80503,Rules + S2,chaser,tag,5.075,tag,5.075
+80503,Rules + S2,evader,tag,18.085,evaded,30.000
+80503,Map MPC + S2,chaser,tag,19.435,tag,19.435
+80503,Map MPC + S2,evader,tag,17.660,evaded,30.000
+80503,Map MPC + Platforms,chaser,evader out,2.060,evader out,2.060
+80503,Map MPC + Platforms,evader,tag,23.215,evaded,30.000
+80504,Rules + S2,chaser,tag,5.705,tag,5.705
+80504,Rules + S2,evader,tag,17.590,evaded,30.000
+80504,Map MPC + S2,chaser,tag,19.705,tag,19.705
+80504,Map MPC + S2,evader,tag,17.200,evaded,30.000
+80504,Map MPC + Platforms,chaser,tag,21.000,tag,21.000
+80504,Map MPC + Platforms,evader,tag,17.340,evaded,30.000
+80505,Rules + S2,chaser,tag,5.790,tag,5.790
+80505,Rules + S2,evader,tag,17.230,evaded,30.000
+80505,Map MPC + S2,chaser,tag,20.690,tag,20.690
+80505,Map MPC + S2,evader,tag,17.230,evaded,30.000
+80505,Map MPC + Platforms,chaser,tag,20.930,tag,20.930
+80505,Map MPC + Platforms,evader,tag,23.190,evaded,30.000
+80506,Rules + S2,chaser,tag,14.720,tag,8.845
+80506,Rules + S2,evader,tag,16.565,evaded,30.000
+80506,Map MPC + S2,chaser,tag,19.295,tag,21.465
+80506,Map MPC + S2,evader,tag,17.130,evaded,30.000
+80506,Map MPC + Platforms,chaser,tag,19.670,tag,21.100
+80506,Map MPC + Platforms,evader,tag,16.185,evaded,30.000
+80507,Rules + S2,chaser,tag,6.305,tag,6.305
+80507,Rules + S2,evader,tag,21.125,evaded,30.000
+80507,Map MPC + S2,chaser,tag,21.005,tag,21.005
+80507,Map MPC + S2,evader,tag,21.025,evaded,30.000
+80507,Map MPC + Platforms,chaser,tag,20.905,tag,20.905
+80507,Map MPC + Platforms,evader,tag,15.850,evaded,30.000
+80508,Rules + S2,chaser,tag,4.920,tag,4.920
+80508,Rules + S2,evader,tag,23.690,evaded,30.000
+80508,Map MPC + S2,chaser,tag,19.940,tag,19.940
+80508,Map MPC + S2,evader,tag,19.450,evaded,30.000
+80508,Map MPC + Platforms,chaser,tag,20.440,tag,20.440
+80508,Map MPC + Platforms,evader,evaded,30.000,evaded,30.000
+80509,Rules + S2,chaser,tag,5.045,tag,5.045
+80509,Rules + S2,evader,tag,18.865,evaded,30.000
+80509,Map MPC + S2,chaser,tag,19.765,tag,19.765
+80509,Map MPC + S2,evader,tag,20.030,evaded,30.000
+80509,Map MPC + Platforms,chaser,tag,21.520,tag,21.520
+80509,Map MPC + Platforms,evader,tag,18.870,evaded,30.000
+80510,Rules + S2,chaser,tag,14.745,tag,8.775
+80510,Rules + S2,evader,tag,17.825,evaded,30.000
+80510,Map MPC + S2,chaser,tag,19.790,tag,19.515
+80510,Map MPC + S2,evader,tag,17.540,evaded,30.000
+80510,Map MPC + Platforms,chaser,tag,20.395,tag,20.270
+80510,Map MPC + Platforms,evader,tag,18.915,evaded,30.000
+80511,Rules + S2,chaser,tag,14.710,tag,8.795
+80511,Rules + S2,evader,tag,19.140,evaded,30.000
+80511,Map MPC + S2,chaser,tag,20.030,tag,20.410
+80511,Map MPC + S2,evader,tag,19.020,evaded,30.000
+80511,Map MPC + Platforms,chaser,tag,20.740,evader out,14.760
+80511,Map MPC + Platforms,evader,tag,18.240,evaded,30.000
+80512,Rules + S2,chaser,tag,14.740,tag,8.945
+80512,Rules + S2,evader,tag,17.425,evaded,30.000
+80512,Map MPC + S2,chaser,tag,19.800,tag,14.270
+80512,Map MPC + S2,evader,tag,17.365,evaded,30.000
+80512,Map MPC + Platforms,chaser,tag,20.510,tag,14.045
+80512,Map MPC + Platforms,evader,tag,16.460,evaded,30.000
+80513,Rules + S2,chaser,tag,19.265,tag,19.265
+80513,Rules + S2,evader,tag,17.530,evaded,30.000
+80513,Map MPC + S2,chaser,tag,20.285,tag,20.285
+80513,Map MPC + S2,evader,evaded,30.000,evaded,30.000
+80513,Map MPC + Platforms,chaser,tag,20.560,tag,20.560
+80513,Map MPC + Platforms,evader,evaded,30.000,evaded,30.000
+80514,Rules + S2,chaser,tag,14.740,tag,8.930
+80514,Rules + S2,evader,tag,18.570,evaded,30.000
+80514,Map MPC + S2,chaser,tag,19.670,tag,14.340
+80514,Map MPC + S2,evader,tag,18.350,evaded,30.000
+80514,Map MPC + Platforms,chaser,tag,20.125,tag,14.715
+80514,Map MPC + Platforms,evader,tag,18.170,evaded,30.000
+80515,Rules + S2,chaser,tag,14.760,tag,9.000
+80515,Rules + S2,evader,tag,19.210,evaded,30.000
+80515,Map MPC + S2,chaser,tag,19.765,tag,16.910
+80515,Map MPC + S2,evader,tag,19.620,evaded,30.000
+80515,Map MPC + Platforms,chaser,tag,20.060,tag,17.330
+80515,Map MPC + Platforms,evader,tag,16.510,evaded,30.000

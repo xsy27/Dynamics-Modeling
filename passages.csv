@@ -1,0 +1,145 @@
+start,opponent,role,skill,begin_s,arrival_s,physical_check,recovery
+80500,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80500,Rules + S2,evader,duck,9.46,12.64,1,stable
+80501,Rules + S2,evader,duck,17.06,19.98,1,stable
+80501,Rules + S2,evader,hurdle,24.50,26.20,1,stable
+80501,Rules + S2,evader,duck,27.44,,1,no_arrival
+80502,Rules + S2,evader,duck,15.64,18.46,1,stable
+80502,Rules + S2,evader,hurdle,22.86,24.56,1,stable
+80503,Rules + S2,evader,duck,15.00,17.90,1,stable
+80503,Rules + S2,evader,hurdle,22.06,23.76,1,stable
+80503,Rules + S2,evader,duck,25.24,28.64,1,end_before_check
+80504,Rules + S2,evader,duck,15.26,18.40,1,stable
+80504,Rules + S2,evader,hurdle,22.44,24.62,1,unstable
+80504,Rules + S2,evader,duck,25.42,28.40,1,stable
+80505,Rules + S2,evader,duck,14.76,17.72,1,stable
+80505,Rules + S2,evader,hurdle,21.90,23.60,1,stable
+80505,Rules + S2,evader,duck,28.14,,1,no_arrival
+80506,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80506,Rules + S2,evader,duck,10.54,13.32,1,stable
+80506,Rules + S2,evader,hurdle,17.30,19.00,1,stable
+80507,Rules + S2,evader,duck,12.42,15.34,1,stable
+80507,Rules + S2,evader,hurdle,19.40,21.18,1,stable
+80507,Rules + S2,evader,duck,22.24,25.04,1,stable
+80507,Rules + S2,evader,duck,29.00,,0,no_arrival
+80508,Rules + S2,evader,duck,15.50,18.44,1,stable
+80508,Rules + S2,evader,hurdle,22.78,24.48,1,stable
+80509,Rules + S2,evader,duck,16.30,19.12,1,stable
+80509,Rules + S2,evader,hurdle,22.72,24.42,1,stable
+80510,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80510,Rules + S2,evader,duck,10.80,13.60,1,stable
+80510,Rules + S2,evader,hurdle,17.22,18.92,1,stable
+80511,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80511,Rules + S2,evader,duck,9.88,12.80,1,stable
+80511,Rules + S2,evader,hurdle,16.88,18.58,1,stable
+80511,Rules + S2,evader,duck,19.72,22.52,1,stable
+80511,Rules + S2,evader,duck,26.52,29.60,1,end_before_check
+80512,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80512,Rules + S2,evader,duck,8.18,11.20,1,stable
+80512,Rules + S2,evader,hurdle,15.24,16.96,1,stable
+80512,Rules + S2,evader,duck,18.06,20.96,1,stable
+80512,Rules + S2,evader,duck,24.32,27.20,1,stable
+80513,Rules + S2,evader,duck,11.56,14.72,1,stable
+80513,Rules + S2,evader,hurdle,18.64,20.34,1,stable
+80513,Rules + S2,evader,duck,25.00,27.88,1,stable
+80514,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80514,Rules + S2,evader,duck,8.62,11.52,1,stable
+80514,Rules + S2,evader,hurdle,15.54,17.24,1,stable
+80515,Rules + S2,chaser,vault and duck,0.92,4.80,1,stable
+80515,Rules + S2,evader,duck,10.16,13.06,1,stable
+80515,Rules + S2,evader,hurdle,17.10,18.88,1,stable
+80500,Map MPC + S2,chaser,vault and duck,0.92,4.80,1,stable
+80500,Map MPC + S2,evader,duck,9.46,12.64,1,stable
+80501,Map MPC + S2,evader,duck,17.04,19.90,1,stable
+80501,Map MPC + S2,evader,hurdle,24.04,25.74,1,stable
+80501,Map MPC + S2,evader,duck,29.38,,0,no_arrival
+80502,Map MPC + S2,evader,duck,15.56,18.30,1,stable
+80502,Map MPC + S2,evader,hurdle,21.90,23.60,1,stable
+80503,Map MPC + S2,evader,duck,14.92,18.08,1,stable
+80503,Map MPC + S2,evader,hurdle,21.66,23.36,1,stable
+80504,Map MPC + S2,evader,duck,15.26,18.40,1,stable
+80504,Map MPC + S2,evader,hurdle,22.44,24.62,1,unstable
+80504,Map MPC + S2,evader,duck,25.42,28.40,1,stable
+80505,Map MPC + S2,evader,duck,14.76,17.72,1,stable
+80505,Map MPC + S2,evader,hurdle,21.90,23.60,1,stable
+80505,Map MPC + S2,evader,duck,28.14,,1,no_arrival
+80506,Map MPC + S2,evader,duck,10.54,13.32,1,stable
+80506,Map MPC + S2,evader,hurdle,17.30,19.00,1,stable
+80507,Map MPC + S2,evader,duck,12.42,15.34,1,stable
+80507,Map MPC + S2,evader,hurdle,19.40,21.18,1,stable
+80507,Map MPC + S2,evader,duck,22.24,25.04,1,stable
+80507,Map MPC + S2,evader,duck,29.00,,0,no_arrival
+80508,Map MPC + S2,evader,duck,15.58,18.56,1,stable
+80508,Map MPC + S2,evader,hurdle,22.16,23.86,1,stable
+80509,Map MPC + S2,evader,duck,16.34,19.14,1,stable
+80509,Map MPC + S2,evader,hurdle,23.56,25.32,1,stable
+80509,Map MPC + S2,evader,duck,26.54,29.32,1,end_before_check
+80510,Map MPC + S2,evader,duck,10.80,13.60,1,stable
+80510,Map MPC + S2,evader,hurdle,17.22,18.92,1,stable
+80511,Map MPC + S2,evader,duck,9.88,12.80,1,stable
+80511,Map MPC + S2,evader,hurdle,16.88,18.58,1,stable
+80511,Map MPC + S2,evader,duck,19.72,22.52,1,stable
+80511,Map MPC + S2,evader,duck,26.52,29.60,1,end_before_check
+80512,Map MPC + S2,chaser,vault and duck,0.92,4.80,1,stable
+80512,Map MPC + S2,evader,duck,8.18,11.20,1,stable
+80512,Map MPC + S2,evader,hurdle,15.24,16.96,1,stable
+80512,Map MPC + S2,evader,duck,18.06,20.96,1,stable
+80512,Map MPC + S2,evader,duck,24.32,27.20,1,stable
+80513,Map MPC + S2,evader,duck,11.56,14.72,1,stable
+80513,Map MPC + S2,evader,hurdle,18.64,20.34,1,stable
+80513,Map MPC + S2,evader,duck,25.00,27.88,1,stable
+80514,Map MPC + S2,chaser,vault and duck,0.92,4.80,1,stable
+80514,Map MPC + S2,evader,duck,8.62,11.52,1,stable
+80514,Map MPC + S2,evader,hurdle,15.54,17.24,1,stable
+80515,Map MPC + S2,chaser,vault and duck,0.92,4.80,1,stable
+80515,Map MPC + S2,evader,duck,10.16,13.06,1,stable
+80515,Map MPC + S2,evader,hurdle,17.10,18.88,1,stable
+80500,Map MPC + Platforms,chaser,vault and duck,0.92,4.80,1,stable
+80500,Map MPC + Platforms,evader,duck,9.46,12.64,1,stable
+80500,Map MPC + Platforms,evader,duck,26.54,29.92,1,end_before_check
+80501,Map MPC + Platforms,evader,duck,17.34,20.46,1,stable
+80501,Map MPC + Platforms,evader,hurdle,25.04,27.08,1,stable
+80501,Map MPC + Platforms,evader,duck,28.10,,1,no_arrival
+80502,Map MPC + Platforms,evader,duck,15.66,,0,no_arrival
+80503,Map MPC + Platforms,evader,duck,14.84,17.78,1,stable
+80503,Map MPC + Platforms,evader,hurdle,21.84,23.54,1,stable
+80503,Map MPC + Platforms,evader,duck,24.72,27.56,1,stable
+80504,Map MPC + Platforms,evader,duck,15.24,18.12,1,stable
+80504,Map MPC + Platforms,evader,hurdle,22.78,24.48,1,stable
+80505,Map MPC + Platforms,evader,duck,14.82,17.64,1,stable
+80505,Map MPC + Platforms,evader,hurdle,22.06,23.88,1,stable
+80506,Map MPC + Platforms,evader,duck,10.54,13.32,1,stable
+80506,Map MPC + Platforms,evader,hurdle,17.30,19.00,1,stable
+80506,Map MPC + Platforms,evader,duck,24.60,27.72,1,stable
+80507,Map MPC + Platforms,evader,duck,12.42,15.34,1,stable
+80507,Map MPC + Platforms,evader,hurdle,19.40,21.18,1,stable
+80507,Map MPC + Platforms,evader,duck,22.24,25.04,1,stable
+80507,Map MPC + Platforms,evader,duck,29.00,,0,no_arrival
+80508,Map MPC + Platforms,evader,duck,15.50,18.44,1,stable
+80508,Map MPC + Platforms,evader,hurdle,22.78,24.48,1,stable
+80509,Map MPC + Platforms,evader,duck,16.34,19.40,1,stable
+80509,Map MPC + Platforms,evader,hurdle,23.34,25.04,1,stable
+80509,Map MPC + Platforms,evader,duck,28.36,,1,no_arrival
+80510,Map MPC + Platforms,evader,duck,10.80,13.60,1,stable
+80510,Map MPC + Platforms,evader,hurdle,17.22,18.92,1,stable
+80511,Map MPC + Platforms,evader,duck,9.88,12.80,1,stable
+80511,Map MPC + Platforms,evader,hurdle,16.88,18.58,1,stable
+80511,Map MPC + Platforms,evader,duck,19.72,22.52,1,stable
+80511,Map MPC + Platforms,evader,duck,26.52,29.60,1,end_before_check
+80512,Map MPC + Platforms,chaser,vault and duck,0.92,4.80,1,stable
+80512,Map MPC + Platforms,evader,duck,8.18,11.20,1,stable
+80512,Map MPC + Platforms,evader,hurdle,15.24,16.96,1,stable
+80512,Map MPC + Platforms,evader,duck,18.06,20.96,1,stable
+80512,Map MPC + Platforms,evader,duck,24.32,27.20,1,stable
+80513,Map MPC + Platforms,evader,duck,11.56,14.72,1,stable
+80513,Map MPC + Platforms,evader,hurdle,18.64,20.34,1,stable
+80513,Map MPC + Platforms,evader,duck,25.00,27.88,1,stable
+80514,Map MPC + Platforms,chaser,vault and duck,0.92,4.80,1,stable
+80514,Map MPC + Platforms,evader,duck,8.62,11.52,1,stable
+80514,Map MPC + Platforms,evader,hurdle,15.54,17.24,1,stable
+80514,Map MPC + Platforms,evader,duck,18.46,21.36,1,stable
+80514,Map MPC + Platforms,evader,duck,26.08,29.02,1,end_before_check
+80515,Map MPC + Platforms,chaser,vault and duck,0.92,4.80,1,stable
+80515,Map MPC + Platforms,evader,duck,10.16,13.06,1,stable
+80515,Map MPC + Platforms,evader,hurdle,17.10,18.88,1,stable
+80515,Map MPC + Platforms,evader,duck,29.80,,0,no_arrival
