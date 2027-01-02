@@ -1,5 +1,7 @@
 # R19.11 · What if the chaser can follow you over the obstacle?
 
+[**How often must the robot see its opponent?**](observations/README.md) · A CPU check of R19.11 at five observation rates, 2 January 2027.
+
 [**Run five games on CPU**](r19/README.md) · [**Watch the replay**](https://raw.githubusercontent.com/xsy27/Dynamics-Modeling/media/pr-34/r19-quad.mp4) · [Planner](r19/brain/contest.py) · [Controller](r19/parkour_3d/runner.py) · [Weights](r18/models.json) · [Paired games](r19/results/games.csv)
 
 In the first two chases, orange ducks under a bench, checks where blue is heading and crosses a diagonal brace to cut off the return. The second tag comes with 0.19 s left. The film then compares two escapes from the same start. When orange follows blue through the first opening, blue slips back through the second.
